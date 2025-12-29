@@ -1,0 +1,32 @@
+.recommended{
+    flex-basis: 30%;
+    margin-left: 10px; 
+}
+
+.side-video-list{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.side-video-list img{
+    width: 45%;
+    border-radius: 5px;
+}
+
+.vid-info{
+    width: 50%;
+    padding-left: 10px;
+}
+
+.vid-info h4{
+    font-size: 13px;
+    margin-bottom: 5px;
+}
+
+@media (max-width:900px){
+    .recommended{
+        flex-basis: 100%;
+        margin-left: 0;
+    }
+}
